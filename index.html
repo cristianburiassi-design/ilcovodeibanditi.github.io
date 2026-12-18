@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Il Covo dei Banditi | Tesori da collezione</title>
+<style>
+:root {
+  --bg:#171916; --panel:#22251f; --gold:#c69b52;
+  --cream:#eee5d3; --muted:#aaa493;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:var(--bg);color:var(--cream);
+ font-family:Georgia,serif;
+}
+header{
+ position:sticky;top:0;z-index:10;
+ background:#171916ee;border-bottom:1px solid #55472f;
+ padding:17px 6%;display:flex;justify-content:space-between;
+ align-items:center;gap:15px;flex-wrap:wrap;
+}
+.logo{font-size:23px;color:var(--gold);font-weight:bold}
+nav{display:flex;gap:17px;flex-wrap:wrap}
+a{color:inherit;text-decoration:none}
+nav a:hover{color:var(--gold)}
+.hero{
+ min-height:510px;display:grid;place-items:center;text-align:center;
+ padding:65px 20px;
+ background:linear-gradient(#111a13aa,#111a13dd),
+ url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1600')
+ center/cover;
+}
+.hero h1{font-size:clamp(38px,7vw,76px);color:var(--gold);margin:10px}
+.hero p{font-size:19px;max-width:650px;line-height:1.6}
+.btn{
+ display:inline-block;padding:13px 25px;background:var(--gold);
+ color:#171916;border:0;border-radius:3px;cursor:pointer;
+ font-weight:bold;margin:8px;
+}
+section{padding:65px 7%;scroll-margin-top:85px}
+h2{text-align:center;color:var(--gold);font-size:34px}
+.subtitle{text-align:center;color:var(--muted);margin-bottom:35px}
+.grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:22px;
+}
+.card{background:var(--panel);border:1px solid #494536}
+.card img{width:100%;height:210px;object-fit:cover}
+.card-content{padding:17px}
+.card h3{color:var(--gold);margin-top:0}
+.price{font-size:20px;color:#e5bd73;font-weight:bold}
+.controls{
+ display:flex;gap:12px;flex-wrap:wrap;justify-content:center;
+ margin:25px 0;
+}
+input,select{
+ background:#292c25;color:white;border:1px solid #766747;
+ padding:12px;border-radius:4px;
+}
+.story{
+ max-width:900px;margin:auto;text-align:center;
+ font-size:18px;line-height:1.8;
+}
+.story strong{color:var(--gold)}
+.banner{
+ background:#29291f;text-align:center;padding:35px;
+ border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);
+}
+.gallery img{width:100%;height:300px;object-fit:cover}
+footer{
+ text-align:center;padding:45px 15px;
+ background:#10120f;color:var(--muted);
+}
+footer strong{color:var(--gold)}
+@media(max-width:600px){
+ header{justify-content:center}
+ nav{justify-content:center;font-size:13px}
+ section{padding:45px 5%}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">☠ IL COVO DEI BANDITI</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#carte">Carte</a>
+  <a href="#collezioni">Collezioni</a>
+  <a href="#poster">Poster</a>
+  <a href="#occasioni">Vendite</a>
+  <a href="#blog">Blog</a>
+  <a href="#storia">La leggenda</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <div>
+  <p>⚓ IL RIFUGIO DEI VERI CACCIATORI DI TESORI ⚓</p>
+  <h1>IL COVO DEI BANDITI</h1>
+  <p>Non cerchiamo tesori. Li troviamo.<br>
+  Carte, rarità, giocattoli e memorabilia per
+  collezionisti senza paura.</p>
+  <a class="btn" href="#carte">ESPLORA IL COVO</a>
+ </div>
+</div>
+
+<section id="carte">
+ <h2>Le carte dei Banditi</h2>
+ <p class="subtitle">Ogni carta racconta una storia. Ogni collezione nasconde un tesoro.</p>
+ <div class="grid">
+  <article class="card">
+   <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?w=600" alt="Carte da collezione">
+   <div class="card-content"><h3>Pokémon</h3>
+   Carte, espansioni e rarità.</div>
+  </article>
+  <article class="card">
+   <img src="https://images.unsplash.com/photo-1606503153255-59d8b8b8219c?w=600" alt="Carte collezionabili">
+   <div class="card-content"><h3>One Piece</h3>
+   Tesori e avventure piratesche.</div>
+  </article>
+  <article class="card">
+   <img src="https://images.unsplash.com/photo-1612404730960-5c71577fca11?w=600" alt="Carte fantasy">
+   <div class="card-content"><h3>Magic: The Gathering</h3>
+   Il potere della magia.</div>
+  </article>
+ </div>
+</section>
+
+<section id="collezioni">
+ <h2>Altri tesori del Covo</h2>
+ <p class="subtitle">Oggetti che meritano un posto nella tua collezione.</p>
+ <div class="grid">
+  <article class="card">
+   <img src="https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=600" alt="Giocattoli">
+   <div class="card-content"><h3>Giocattoli</h3>Vintage, action figure e rarità.</div>
+  </article>
+  <article class="card">
+   <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=600" alt="Oggetti da collezione">
+   <div class="card-content"><h3>Oggetti da collezione</h3>Memorabilia e pezzi speciali.</div>
+  </article>
+ </div>
+</section>
+
+<section id="occasioni">
+ <h2>Il Mercato dei Banditi</h2>
+ <p class="subtitle">Occasioni, rarità e tesori per ogni portafoglio.</p>
+ <div class="controls">
+  <input id="search" placeholder="Cerca un tesoro..." oninput="render()">
+  <select id="category" onchange="render()">
+   <option value="">Tutte le categorie</option>
+   <option>Pokémon</option><option>One Piece</option>
+   <option>Magic</option><option>Giocattoli</option>
+   <option>Collezionismo</option>
+  </select>
+  <select id="sort" onchange="render()">
+   <option value="asc">Prezzo: crescente</option>
+   <option value="desc">Prezzo: decrescente</option>
+  </select>
+ </div>
+ <div class="grid" id="products"></div>
+ <p class="subtitle">Prezzi e prodotti mostrati sono esempi dimostrativi.</p>
+</section>
+
+<section id="poster">
+ <h2>La Galleria del Cinema</h2>
+ <p class="subtitle">Manifesti, locandine e grandi storie da appendere alle pareti.</p>
+ <div class="grid gallery">
+  <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600" alt="Cinema">
+  <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=600" alt="Sala cinematografica">
+  <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=600" alt="Proiettore cinematografico">
+ </div>
+</section>
+
+<section id="blog">
+ <h2>Il Diario del Covo</h2>
+ <p class="subtitle">Storie, consigli e segreti dal mondo del collezionismo.</p>
+ <div class="grid">
+  <article class="card"><div class="card-content">
+   <h3>Come riconoscere una carta rara</h3>
+   Una guida per imparare a osservare dettagli, condizioni e valore delle carte.
+  </div></article>
+  <article class="card"><div class="card-content">
+   <h3>Il fascino del vintage</h3>
+   Perché i vecchi giocattoli continuano a far sognare generazioni di collezionisti.
+  </div></article>
+  <article class="card"><div class="card-content">
+   <h3>La caccia al tesoro</h3>
+   Le storie e le avventure dietro gli oggetti più particolari del Covo.
+  </div></article>
+ </div>
+</section>
+
+<section id="storia">
+ <h2>La leggenda del Covo</h2>
+ <div class="story">
+  <p>Ogni grande avventura nasce da una passione.
+  La nostra nasce da <strong>Salvatorre, il Bandito Pioniere</strong>,
+  che da oltre 40 anni percorre strade, mercatini e luoghi
+  dimenticati alla ricerca di tesori più o meno nascosti.</p>
+  <p>Un giorno il destino ha fatto incontrare la sua strada con
+  quella di <strong>Cris, pirata e filibustiere</strong>, navigatore
+  di terre lontane, esploratore di mondi e cacciatore di rarità.</p>
+  <p>Dopo tante avventure, Cris si è riunito a Salvatorre.
+  Insieme hanno deciso di aprire il loro tesoro ai
+  <strong>Banditi più audaci</strong>.</p>
+  <p>Nasce così <strong>Il Covo dei Banditi</strong>: un luogo dove
+  ogni oggetto ha una storia, ogni collezione è un'avventura
+  e ogni appassionato è uno di noi.</p>
+  <h3 style="color:#c69b52">UNA CIURMA. MILLE TESORI. NESSUN LIMITE.</h3>
+ </div>
+</section>
+
+<div class="banner">
+ <h2>Entra nella ciurma!</h2>
+ <p>Il prossimo tesoro potrebbe essere proprio quello che stai cercando.</p>
+ <a class="btn" href="#occasioni">SCOPRI LE OCCASIONI</a>
+</div>
+
+<footer>
+ <strong>☠ IL COVO DEI BANDITI ☠</strong>
+ <p>Il rifugio dei cacciatori di tesori.</p>
+ <p>Salvatorre & Cris – Dal mondo dei tesori al mondo dei Banditi.</p>
+ <p>© 2026 Il Covo dei Banditi</p>
+</footer>
+
+<script>
+const products = [
+ {name:"Carta Pokémon",cat:"Pokémon",price:15},
+ {name:"Carta One Piece",cat:"One Piece",price:12},
+ {name:"Carta Magic",cat:"Magic",price:20},
+ {name:"Action Figure",cat:"Giocattoli",price:35},
+ {name:"Oggetto vintage",cat:"Collezionismo",price:45},
+ {name:"Carta rara Pokémon",cat:"Pokémon",price:80}
+];
+
+function render(){
+ const q=document.getElementById("search").value.toLowerCase();
+ const c=document.getElementById("category").value;
+ const sort=document.getElementById("sort").value;
+ let list=products.filter(p=>
+  p.name.toLowerCase().includes(q) &&
+  (!c || p.cat===c)
+ );
+ list.sort((a,b)=>sort==="asc"?a.price-b.price:b.price-a.price);
+ document.getElementById("products").innerHTML=
+ list.map(p=>`
+ <article class="card">
+ <div class="card-content">
+ <h3>${p.name}</h3>
+ <p>${p.cat}</p>
+ <div class="price">€ ${p.price.toFixed(2)}</div>
+ </div></article>`).join("") ||
+ "<p>Nessun tesoro trovato.</p>";
+}
+render();
+</script>
+</body>
+</html>
